@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">ExamDesk</string>
+    <string name="app_tagline">Exam Seating &amp; Notice Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_seating">Seating</string>
+    <string name="nav_notices">Notices</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome_title">School Exam &amp; Notice Hub</string>
+    <string name="dashboard_welcome_subtitle">Configure exam halls, assign invigilators, and publish official school notices in minutes.</string>
+    <string name="stat_rooms_configured">Rooms Configured</string>
+    <string name="stat_student_capacity">Student Capacity</string>
+    <string name="stat_teachers_assigned">Teachers Assigned</string>
+    <string name="stat_notices_created">Notices Created</string>
+    <string name="action_seating_title">1. Seating Arrangement Generator</string>
+    <string name="action_seating_subtitle">Set up rooms, benches, roll numbers, anti-cheating mixing, and teacher duties.</string>
+    <string name="action_notice_title">2. Notice Board Creator</string>
+    <string name="action_notice_subtitle">Draft circulars from templates, style with school branding, and export A4 PDFs or images.</string>
+    <string name="reset_all_label">Reset / Clear All</string>
+    <string name="reset_confirm_title">Reset all workspace data?</string>
+    <string name="reset_confirm_message">This will clear your saved rooms, student lists, generated seating charts, and drafted notices. This action cannot be undone.</string>
+    <string name="confirm_reset">Clear Everything</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Seating Generator -->
+    <string name="seating_module_title">Seating Arrangement Generator</string>
+    <string name="seating_tab_setup">Setup Form</string>
+    <string name="seating_tab_chart">Visual Chart</string>
+    <string name="generate_arrangement">Generate Arrangement</string>
+    <string name="shuffle_regenerate">Shuffle / Regenerate</string>
+    <string name="print_export_rooms">Print / Export Room Charts</string>
+    <string name="export_pdf">Share PDF</string>
+    <string name="print_charts">Print Charts</string>
+    <string name="teachers_desk">TEACHER\'S DESK</string>
+    <string name="swap_mode_hint">Tap any two student seats to swap them instantly.</string>
+    <string name="swap_selected_hint">Selected %1$s — tap another seat to swap, or tap again to cancel.</string>
+
+    <!-- Notice Creator -->
+    <string name="notice_module_title">Notice Board Creator</string>
+    <string name="notice_tab_editor">Editor &amp; Style</string>
+    <string name="notice_tab_preview">A4 Live Preview</string>
+    <string name="print_notice">Print Notice</string>
+    <string name="download_image">Share Image</string>
+    <string name="download_pdf">Share PDF</string>
+    <string name="save_notice">Save Copy</string>
+    <string name="upload_school_logo">Upload Logo</string>
+    <string name="remove_school_logo">Remove</string>
+</resources>
